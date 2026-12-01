@@ -13,7 +13,7 @@ authors = [{ name = "Tobias Kiermeyer" }]
 dependencies = [
     "jax==0.4.38",
     "jaxlib==0.4.38",
-    "flax==0.10.6",
+    "flax==0.10.4",                  # newest flax compatible with jax 0.4.38 (0.10.5+ needs jax>=0.5.1)
     "optax==0.2.4",
     "numpy==1.26.4",
     "scipy==1.10.1",
